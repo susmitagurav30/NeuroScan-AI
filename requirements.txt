@@ -1,0 +1,37 @@
+<<<<<<< HEAD
+
+torch
+torchvision
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+fastapi
+uvicorn[standard]
+streamlit
+mlflow
+streamlit>=1.40,<2.0
+pandas>=2.0
+Pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+=======
+
+torch
+torchvision
+numpy
+pandas
+pillow
+matplotlib
+scikit-learn
+fastapi
+uvicorn[standard]
+streamlit
+mlflow
+streamlit>=1.40,<2.0
+pandas>=2.0
+Pillow>=10.0
+torch>=2.2
+torchvision>=0.17
+>>>>>>> b5ed1b13c5941db31cacddc561bbb7f02ba5c432

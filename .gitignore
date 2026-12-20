@@ -1,0 +1,28 @@
+
+# Dataset and model files
+data/
+models/
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and local configuration
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+.venv/
+.venv_new/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+users.db
+*.db
+.DS_Store
