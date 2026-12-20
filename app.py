@@ -351,16 +351,25 @@ header[data-testid="stHeader"] {
     background: #203451 !important;
 }
 
-/* Alerts, captions and expanders */
-[data-testid="stAlert"] {
+/* Alerts - NeuroScan dark theme */
+.stApp [data-testid="stAlert"] {
     background: #14213a !important;
+    background-color: #14213a !important;
     color: #f2f6ff !important;
-    border: 1px solid #304766 !important;
+    border: 1px solid #54e4e2 !important;
+    border-radius: 12px !important;
 }
 
-[data-testid="stAlert"] p,
-[data-testid="stAlert"] span {
+.stApp [data-testid="stAlert"] > div {
+    background: transparent !important;
+}
+
+.stApp [data-testid="stAlert"] *,
+.stApp [data-testid="stAlert"] p,
+.stApp [data-testid="stAlert"] span {
     color: #f2f6ff !important;
+    -webkit-text-fill-color: #f2f6ff !important;
+    opacity: 1 !important;
 }
 
 [data-testid="stCaptionContainer"],
